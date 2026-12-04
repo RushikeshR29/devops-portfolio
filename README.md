@@ -116,12 +116,6 @@ Then open **http://localhost:8080** in your browser.
 - [ ] Enforce the SonarQube Quality Gate in the pipeline
 - [ ] Slack / email notifications on build status
 
-## 👤 Author
-
-**Rushikesh Raut** — AWS DevOps Engineer · Pune, India
-
-[![GitHub](https://img.shields.io/badge/GitHub-RushikeshR29-181717?style=flat&logo=github)](https://github.com/RushikeshR29)
-
 <div align="center">
 
 ⭐ If you found this project useful, consider giving it a star!
